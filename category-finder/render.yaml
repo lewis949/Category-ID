@@ -1,0 +1,10 @@
+# Render Blueprint — deploys this app as a free web service.
+# In Render: New + > Blueprint, point it at this repo, and it uses the settings below.
+services:
+  - type: web
+    name: category-id-finder
+    runtime: node
+    plan: free
+    buildCommand: ""      # nothing to build — pure static files + node server
+    startCommand: node server.js
+    autoDeploy: true

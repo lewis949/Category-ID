@@ -1,0 +1,12 @@
+{
+  "name": "category-id-finder",
+  "version": "1.0.0",
+  "description": "Search a product type and get the Category ID for each marketplace to copy into OneSila.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
