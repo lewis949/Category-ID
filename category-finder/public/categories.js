@@ -33,6 +33,18 @@ const PRODUCTS = [
     },
   },
   {
+    type: "Mens T-Shirt",
+    aliases: ["tshirt", "tee", "t shirt"],
+    ids: {
+      amazon:     "1731028031",
+      ebay:       "15687",
+      shein:      "1978",
+      debenhams:  "men-clothing-mens_t-shirts",
+      tesco:      "gid://shopify/TaxonomyCategory/aa-1-13-11",
+      range:      "447209",
+    },
+  },
+  {
     type: "Tie",
     aliases: ["ties", "neckties"],
     ids: {
