@@ -33,6 +33,18 @@ const PRODUCTS = [
     },
   },
   {
+    type: "Tie",
+    aliases: ["ties", "neckties"],
+    ids: {
+      amazon:     "1731135031",
+      ebay:       "15662",
+      shein:      "9346",
+      debenhams:  "toys-dress_up_and_role_play",
+      tesco:      "gid://shopify/TaxonomyCategory/aa-3-3-2",
+      range:      "79728",
+    },
+  },
+  {
     type: "Costume",
     aliases: ["fancy dress", "outfit", "dress up"],
     ids: {
