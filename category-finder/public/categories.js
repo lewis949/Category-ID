@@ -21,7 +21,7 @@
 
 const PRODUCTS = [
   {
-    type: "T-Shirt",
+    type: "Womens T-Shirt / Baby Tee",
     aliases: ["tshirt", "tee", "t shirt"],
     ids: {
       amazon:     "1731502031",
@@ -93,8 +93,8 @@ const PRODUCTS = [
    ============================================================================= */
 
 const MARKETPLACES = [
-  { key: "amazon",    label: "Amazon UK" },
-  { key: "ebay",      label: "eBay UK" },
+  { key: "amazon",    label: "Amazon" },
+  { key: "ebay",      label: "eBay" },
   { key: "shein",     label: "Shein" },
   { key: "debenhams", label: "Debenhams" },
   { key: "tesco",     label: "Tesco" },
