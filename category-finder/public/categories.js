@@ -50,8 +50,32 @@ const PRODUCTS = [
     ids: {
       amazon:     "1731135031",
       ebay:       "15662",
-      shein:      "9346",
+      shein:      "15654",
       debenhams:  "toys-dress_up_and_role_play",
+      tesco:      "gid://shopify/TaxonomyCategory/aa-3-3-2",
+      range:      "79728",
+    },
+  },
+  {
+    type: "Womens Costume",
+    aliases: ["fancy dress", "ladies costume", "ladies fancy dress", "womens fancy dress"],
+    ids: {
+      amazon:     "26911345031",
+      ebay:       "53369",
+      shein:      "9346",
+      debenhams:  "women-clothing-womens_fancy_dress",
+      tesco:      "gid://shopify/TaxonomyCategory/aa-3-3-2",
+      range:      "79728",
+    },
+  },
+  {
+    type: "Mens Costume",
+    aliases: ["fancy dress", "mens fancy dress"],
+    ids: {
+      amazon:     "26911345031",
+      ebay:       "52762",
+      shein:      "15654",
+      debenhams:  "men-clothing-mens_fancy_dress",
       tesco:      "gid://shopify/TaxonomyCategory/aa-3-3-2",
       range:      "79728",
     },
